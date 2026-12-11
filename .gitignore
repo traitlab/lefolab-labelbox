@@ -115,3 +115,6 @@ projects/*/output_maps/
 # Cache folders (embeddings, GBIF lookups, ...)
 projects/*/cache/
 migration/arbutus/cache/
+
+# Logs
+*.log
