@@ -39,7 +39,7 @@ else
 fi
 
 # Define projects array
-projects=("2025_TBS" "2024_BCI_NEW" "2024_BCI" "2024_BCI_PLOTS" "2024_BCI_OFFISLAND" "2024_BCI_PLOTS_OLD" "2024_BCI_NORTHEAST_OLD")
+projects=("2025_TBS" "2024_BCI_NEW" "2024_BCI" "2024_BCI_PLOTS" "2024_BCI_OFFISLAND")
 output_dir="/data/sharing/labelbox/exports"
 versioning_dir="/data/sharing/labelbox/versioning"
 DATE=$(date '+%Y%m%d')
@@ -104,8 +104,6 @@ rclone --config "${PROJECT_ROOT}/rclone_newArbutus.conf" copy "$output_dir" Arbu
     --include "2024_bci.json" \
     --include "2024_BCI_old.json" \
     --include "2024_BCI_plots.json" \
-    --include "2024_BCI_plots_old.json" \
-    --include "2024_BCI_northeast_old.json" \
     --include "2024_BCI_Off-island.json"
 check_command "Transfer to the new Arbutus server"
 log_message "Transfer to the new Arbutus completed successfully"
