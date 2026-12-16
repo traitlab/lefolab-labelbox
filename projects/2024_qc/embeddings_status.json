@@ -1,0 +1,11 @@
+{
+  "project": "2024_qc",
+  "embedding_name": "PlantNet-v7.5-1280px",
+  "version_slug": "v7.5",
+  "dataset_name": "2024_qc",
+  "dataset_id": "cmv9vw7oh000107493ehybx10",
+  "total_rows": 222,
+  "completed_rows": 222,
+  "all_complete": true,
+  "last_run": "2026-12-14T20:11:29.263053"
+}

@@ -1,0 +1,11 @@
+{
+  "project": "baja_guaiacum",
+  "embedding_name": "PlantNet-v7.5-1280px",
+  "version_slug": "v7.5",
+  "dataset_name": "baja_guaiacum",
+  "dataset_id": "cmvphr356003p0702sbln4vzs",
+  "total_rows": 329,
+  "completed_rows": 329,
+  "all_complete": true,
+  "last_run": "2026-12-15T17:07:18.614471"
+}

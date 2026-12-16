@@ -1,0 +1,11 @@
+{
+  "project": "2025_tiputini",
+  "embedding_name": "PlantNet-v7.5-1280px",
+  "version_slug": "v7.5",
+  "dataset_name": "2025_tiputini",
+  "dataset_id": "cmuohhw2t001c0796hzvenokw",
+  "total_rows": 1241,
+  "completed_rows": 1241,
+  "all_complete": true,
+  "last_run": "2026-12-14T18:21:24.575305"
+}

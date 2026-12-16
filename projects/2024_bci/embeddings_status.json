@@ -1,11 +1,11 @@
 {
   "project": "2024_bci",
-  "embedding_name": "PlantNet-v7.4-1280px",
-  "version_slug": "v7.4",
+  "embedding_name": "PlantNet-v7.5-1280px",
+  "version_slug": "v7.5",
   "dataset_name": "2024_bci",
   "dataset_id": "cmon3zoss00wu0705ertl0vd7",
-  "total_rows": 5620,
-  "completed_rows": 5620,
+  "total_rows": 5201,
+  "completed_rows": 5201,
   "all_complete": true,
-  "last_run": "2026-07-23T15:45:14.435685"
+  "last_run": "2026-12-16T07:13:55.002792"
 }
